@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/api/oauth-start",    "destination": "/api/oauth-start.js" },
+    { "source": "/api/oauth-callback", "destination": "/api/oauth-callback.js" },
+    { "source": "/api/send-chat",      "destination": "/api/send-chat.js" },
+    { "source": "/api/youtube",        "destination": "/api/youtube.js" }
+  ]
+}
